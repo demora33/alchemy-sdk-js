@@ -38,9 +38,6 @@
     "type": "git",
     "url": "git+https://github.com/alchemyplatform/alchemy-sdk-js.git"
   },
-  "files": [
-    "dist"
-  ],
   "lint-staged": {
     "**/*.ts": [
       "yarn lint-file --fix",
